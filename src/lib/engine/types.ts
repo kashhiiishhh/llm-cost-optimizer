@@ -20,6 +20,9 @@ export interface ModelPrice {
   model: string;
   inputPer1M: number;
   outputPer1M: number;
+  cacheReadPer1M?: number;
+  cacheWritePer1M?: number;
+  batchDiscount?: number; // fraction off, e.g. 0.5
   sourceUrl: string;
   checkedOn: string;
 }
