@@ -8,3 +8,10 @@
 **Learned:** npm rejects capitalised folder names with `create-next-app .`. Vitest needed a newer `@types/node`. CI failed because Next.js route types are generated locally, so I added `next typegen` before the typecheck.
 **Stuck on:** Dependency conflicts during setup, and the first CI failure. Both fixed.
 **Tomorrow:** Record real prices from official pages in PRICING_SOURCES.md, build the price table, and add the downgrade, caching and batch calculations with tests.
+
+## Day 2 — 2026-12-18
+**Hours worked:** 2
+**Shipped today:** Cost engine with ordered levers (downgrade, routing, caching, batch, committed discount), 8 new engine tests, price table, PRICING_SOURCES.md, MODEL_TIERS.md.
+**Learned:** Computing each lever as "cost before minus cost after" in a fixed order makes double-counting impossible by construction.
+**Stuck on:** ...
+**Tomorrow:** Workload form with persisted state, results page, chart, intake API with Zod validation and fallback.
