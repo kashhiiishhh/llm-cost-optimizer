@@ -1,47 +1,49 @@
 # PRICING_SOURCES.md
 
-Pricing checked: 2026-12-18  
-Currency: USD  
-Unit: Price per 1 million tokens (MTok)
+Pricing checked: 2026-12-19
+Currency: USD
+Unit: Price per 1 million tokens (MTok), standard (non-priority) processing
 
 ## OpenAI
-- Flagship: [official model name] — input $[X] / output $[Y] per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-18
-- Mid-tier: [official model name] — input $[X] / output $[Y] per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-18
-- Smallest: [official model name] — input $[X] / output $[Y] per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-18
-- Prompt caching: Write $[X] / Read $[Y] per 1M tokens — same source — checked 2026-12-18
-- Batch: [discount percentage or not offered] — same source — checked 2026-12-18
+- gpt-6.3-astra (flagship): input $8 / output $40 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-19
+- gpt-6.2-sol (mid-tier): input $2 / output $10 per 1M tokens — same source — checked 2026-12-19
+- gpt-6-luna (smallest): input $0.10 / output $0.50 per 1M tokens — same source — checked 2026-12-19
+- Prompt caching (30-minute write): astra write $10 / read $0.40; sol write $2.50 / read $0.10; luna write $0.125 / read $0.01 per 1M tokens — same source — checked 2026-12-19
+- Batch: 50% off — same source — checked 2026-12-19
+- Note: short-context rates (up to 272K input tokens); long context costs more.
 
 ## Anthropic
-- Flagship: [official model name] — input $[X] / output $[Y] per 1M tokens — https://docs.claude.com/en/docs/about-claude/pricing — checked 2026-12-18
-- Mid-tier: [official model name] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Smallest: [official model name] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Prompt caching: Write $[X] / Read $[Y] per 1M tokens — same source — checked 2026-12-18
-- Batch: [discount percentage or not offered] — same source — checked 2026-12-18
+- claude-opus-5-5 (flagship): input $4 / output $20 per 1M tokens — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-19
+- claude-sonnet-5-5 (mid-tier): input $2 / output $10 per 1M tokens — same source — checked 2026-12-19
+- claude-haiku-5-5 (smallest): input $0.10 / output $0.50 per 1M tokens for prompts up to 100K tokens ($0.50 / $2.50 above that) — same source — checked 2026-12-19
+- Prompt caching (5-minute write): Opus write $5 / read $0.20; Sonnet write $2.50 / read $0.10; Haiku write $0.125 / read $0.01 per 1M tokens — same source — checked 2026-12-19
+- Batch: 50% off input and output — same source — checked 2026-12-19
 
-## Google Gemini
-- Flagship: [official model name] — input $[X] / output $[Y] per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18
-- Mid-tier: [official model name] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Smallest: [official model name] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Prompt caching: Write $[X] / Read $[Y] per 1M tokens — same source — checked 2026-12-18
-- Batch: [discount percentage or not offered] — same source — checked 2026-12-18
+## Google Gemini (VERIFY: re-read the page and replace with the 3 current models)
+- gemini-3.1-pro-preview (flagship): input $2 / output $12 per 1M tokens (prompts up to 200K) — https://ai.google.dev/gemini-api/docs/pricing — checked [date you verify]
+- gemini-3.5-flash (mid-tier): input $1.50 / output $9 per 1M tokens — same source — checked [date]
+- gemini-3.1-flash-lite (smallest): input $0.25 / output $1.50 per 1M tokens — same source — checked [date]
+- Prompt caching: read $0.20 / $0.15 / $0.025 respectively; no per-token write fee, storage is billed per hour instead (ignored in the engine) — same source — checked [date]
+- Batch: 50% off — same source — checked [date]
 
 ## Mistral
-- Flagship: [official model name] — input $[X] / output $[Y] per 1M tokens — https://mistral.ai/pricing — checked 2026-12-18
-- Mid-tier: [official model name] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Smallest: [official model name] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Prompt caching: [write/read prices or not offered] — same source — checked 2026-12-18
-- Batch: [discount percentage or not offered] — same source — checked 2026-12-18
+- mistral-large-4 (flagship): input $0.70 / output $2.10 per 1M tokens — https://docs.mistral.ai/inference/pricing — checked 2026-12-19
+- mistral-5-flash (mid-tier): input $0.21 / output $0.60 per 1M tokens — same source — checked 2026-12-19
+- mistral-5-nano (smallest): input $0.105 / output $0.30 per 1M tokens — same source — checked 2026-12-19
+- Prompt caching: cached input read $0.07 / $0.025 / $0.0125 respectively; no separate write price listed — same source — checked 2026-12-19
+- Batch: VERIFY (the page has a Batch price toggle; I assumed 50% off)
 
 ## DeepSeek
-- Flagship: [official model name] — input $[X] / output $[Y] per 1M tokens — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18
-- Mid-tier: [official model name or not listed] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Smallest: [official model name] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Prompt caching: Write $[X] / Read $[Y] per 1M tokens, or not offered — same source — checked 2026-12-18
-- Batch: [discount percentage or not offered] — same source — checked 2026-12-18
+- deepseek-v4-pro (flagship): input (cache miss) $1.32 / output $3.96 per 1M tokens at peak hours; half price off-peak — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-19
+- Mid-tier: not listed (only two current text models)
+- deepseek-flash (smallest): input $0.30 / output $1.20 per 1M tokens at peak hours; half price off-peak — same source — checked 2026-12-19
+- Prompt caching: cache hit read $0.044 (pro) / $0.006 (flash) at peak; no separate write price — same source — checked 2026-12-19
+- Batch: not offered (none listed on the page)
+- Note: the engine uses peak rates as the conservative list price.
 
-## Groq (Llama)
-- Flagship: [official model name] — input $[X] / output $[Y] per 1M tokens — https://groq.com/pricing — checked 2026-12-18
-- Mid-tier: [official model name or not listed] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Smallest: [official model name] — input $[X] / output $[Y] per 1M tokens — same source — checked 2026-12-18
-- Prompt caching: [write/read prices or not offered] — same source — checked 2026-12-18
-- Batch: [discount percentage or not offered] — same source — checked 2026-12-18
+## Groq (open-weight gpt-oss; VERIFY all rows at console.groq.com/docs/models)
+- gpt-oss-120b (flagship): input $0.15 / output $0.60 per 1M tokens — https://console.groq.com/docs/models — checked [date you verify]
+- Mid-tier: not listed
+- gpt-oss-20b (smallest): input $0.075 / output $0.30 per 1M tokens — same source — checked [date]
+- Prompt caching: automatic 50% off cached input ($0.075 / $0.0375); no write fee — same source — checked [date]
+- Batch: 50% off — same source — checked [date]
