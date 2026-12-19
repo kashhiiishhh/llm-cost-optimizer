@@ -15,3 +15,10 @@
 **Learned:** Computing each lever as "cost before minus cost after" in a fixed order makes double-counting impossible by construction.
 **Stuck on:** ...
 **Tomorrow:** Workload form with persisted state, results page, chart, intake API with Zod validation and fallback.
+
+## Day 3 — 2026-12-19
+**Hours worked:** 3
+**Shipped today:** Sourced price table for six providers, model tiers, workload form with localStorage persistence, AI intake endpoint with Zod validation and manual fallback, results page with per-line breakdown and lever chart, 4 intake validation tests.
+**Learned:** ...
+**Stuck on:** ...
+**Tomorrow:** Lead capture (Supabase + Resend), rate limiting and daily spend cap, shareable report URL with OG image, deploy to Vercel.
