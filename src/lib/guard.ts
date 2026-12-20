@@ -22,8 +22,10 @@ export async function allow(
       p_max: max,
       p_window_seconds: windowSeconds,
     });
+    if (error) console.error("[guard] rate limit rpc failed:", error.message);
     return !error && data === true;
-  } catch {
+  } catch (e) {
+    console.error("[guard] rate limit threw:", e instanceof Error ? e.message : e);
     return false;
   }
 }
@@ -32,8 +34,10 @@ export async function allow(
 export async function withinDailyCap(max: number): Promise<boolean> {
   try {
     const { data, error } = await db().rpc("bump_llm_calls", { p_max: max });
+    if (error) console.error("[guard] daily cap rpc failed:", error.message);
     return !error && data === true;
-  } catch {
+  } catch (e) {
+    console.error("[guard] daily cap threw:", e instanceof Error ? e.message : e);
     return false;
   }
 }
