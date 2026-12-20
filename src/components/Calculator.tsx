@@ -1,5 +1,5 @@
 "use client";
-
+import ShareAndSave from "./ShareAndSave";
 import { useEffect, useMemo, useState } from "react";
 import { z } from "zod";
 import LineEditor from "./LineEditor";
@@ -183,7 +183,16 @@ export default function Calculator() {
           Something in the form could not be calculated. Check each line&apos;s provider and model.
         </p>
       )}
-      {analysis && <Results analysis={analysis} lines={lines} />}
+            {analysis && (
+        <>
+          <Results analysis={analysis} lines={lines} />
+          <ShareAndSave
+            lines={lines}
+            monthlySavings={analysis.monthlySavings}
+            annualSavings={analysis.annualSavings}
+          />
+        </>
+      )}
     </div>
   );
 }

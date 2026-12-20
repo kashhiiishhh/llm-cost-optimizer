@@ -51,13 +51,14 @@ export default function Results({ analysis, lines }: { analysis: Analysis; lines
       {monthly < 50 && (
         <p className="rounded border border-gray-300 bg-white p-4 text-gray-800">
           Your setup already looks efficient. We found about {usd(monthly)} a month in savings,
-          so we won&apos;t invent more. (Price-drop alert signup comes on Day 4.)
+          so we won&apos;t invent more. Leave your email below and we&apos;ll tell you when
+          prices drop for your stack.
         </p>
       )}
       {monthly >= 1000 && (
         <p className="rounded border border-emerald-300 bg-emerald-50 p-4 text-emerald-900">
           That is real money. Meterline&apos;s committed capacity and routing gateway can help
-          you capture more of it. (Call booking comes on Day 4.)
+          you capture more of it. Tick the box below to book a call.
         </p>
       )}
 
@@ -73,8 +74,10 @@ export default function Results({ analysis, lines }: { analysis: Analysis; lines
                   <span>{usd(v)}/mo</span>
                 </div>
                 <div className="mt-1 h-3 rounded bg-gray-200" aria-hidden="true">
-                  <div className="h-3 rounded bg-emerald-600"
-                    style={{ width: `${v > 0 ? Math.max(2, (v / max) * 100) : 0}%` }} />
+                  <div
+                    className="h-3 rounded bg-emerald-600"
+                    style={{ width: `${v > 0 ? Math.max(2, (v / max) * 100) : 0}%` }}
+                  />
                 </div>
               </li>
             );
@@ -83,11 +86,11 @@ export default function Results({ analysis, lines }: { analysis: Analysis; lines
         <p className="mt-2 text-xs text-gray-700">
           Levers are applied in order (downgrade, routing, caching, batch, committed discount),
           and each saving is measured on what the previous step left, so nothing is counted twice.
-         <p className="mt-1 text-xs text-gray-700">
+        </p>
+        <p className="mt-1 text-xs text-gray-700">
           Routing assumes an easy-request share of 50% for chat, 80% for extraction, 60% for
           summarisation, 50% for RAG, 30% for code and 20% for agentic work. These are estimates
           based on how simple each task type usually is, so test on your own traffic.
-        </p>
         </p>
       </div>
 

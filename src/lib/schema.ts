@@ -5,9 +5,9 @@ export const TASKS = ["chat", "extraction", "summarisation", "code", "rag", "age
 export const QUALITY = ["frontier", "good_enough", "cheapest"] as const;
 
 export const lineSchema = z.object({
-  id: z.string(),
-  provider: z.string().min(1),
-  model: z.string().min(1),
+  id: z.string().max(64),
+  provider: z.string().min(1).max(100),
+  model: z.string().min(1).max(100),
   requestsPerMonth: z.number().min(0).max(10_000_000_000),
   inputTokens: z.number().min(0).max(2_000_000),
   outputTokens: z.number().min(0).max(2_000_000),
