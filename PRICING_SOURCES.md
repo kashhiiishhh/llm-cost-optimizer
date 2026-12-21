@@ -41,9 +41,11 @@ Unit: Price per 1 million tokens (MTok), standard (non-priority) processing
 - Batch: not offered (none listed on the page)
 - Note: the engine uses peak rates as the conservative list price.
 
-## Groq (open-weight gpt-oss; VERIFY all rows at console.groq.com/docs/models)
-- gpt-oss-120b (flagship): input $0.15 / output $0.60 per 1M tokens — https://console.groq.com/docs/models — checked [date you verify]
+## Groq (open-weight GPT-OSS)
+
+- gpt-oss-120b (flagship): input $0.33 / output $0.71 per 1M tokens — https://console.groq.com/docs/models — checked 2026-12-21
 - Mid-tier: not listed
-- gpt-oss-20b (smallest): input $0.075 / output $0.30 per 1M tokens — same source — checked [date]
-- Prompt caching: automatic 50% off cached input ($0.075 / $0.0375); no write fee — same source — checked [date]
-- Batch: 50% off — same source — checked [date]
+- gpt-oss-20b (smallest): input $0.17 / output $0.36 per 1M tokens — same source — checked 2026-12-21
+- Prompt caching: automatic 50% discount on cached input (120B: $0.17 / 20B: $0.09 per 1M tokens); no write fee — https://console.groq.com/docs/prompt-caching — checked 2026-12-21
+- Batch: 50% off — https://console.groq.com/docs/batch — checked 2026-12-21
+- Note: Batch and prompt-caching discounts do not stack. Batch requests receive the 50% batch discount regardless of cache status.

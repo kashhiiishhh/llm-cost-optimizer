@@ -7,7 +7,7 @@ const D = "https://api-docs.deepseek.com/quick_start/pricing";
 const M = "https://docs.mistral.ai/inference/pricing";
 const G = "https://ai.google.dev/gemini-api/docs/pricing";
 const Q = "https://console.groq.com/docs/models";
-const DATE = "2026-12-19";
+const DATE = "2026-12-21";
 
 export const PRICES: ModelPrice[] = [
   // Anthropic: cache write = 5-minute cache. Haiku 5.5 uses the <=100K-token prompt rate.
@@ -34,7 +34,25 @@ export const PRICES: ModelPrice[] = [
   { provider: "google", model: "gemini-3.5-flash", inputPer1M: 1.5, outputPer1M: 9, cacheReadPer1M: 0.15, batchDiscount: 0.5, sourceUrl: G, checkedOn: DATE },
   { provider: "google", model: "gemini-3.1-flash-lite", inputPer1M: 0.25, outputPer1M: 1.5, cacheReadPer1M: 0.025, batchDiscount: 0.5, sourceUrl: G, checkedOn: DATE },
 
-  // GROQ (open-weight gpt-oss): VERIFY. Cache read = 50% off per secondary sources.
-  { provider: "groq", model: "gpt-oss-120b", inputPer1M: 0.15, outputPer1M: 0.6, cacheReadPer1M: 0.075, batchDiscount: 0.5, sourceUrl: Q, checkedOn: DATE },
-  { provider: "groq", model: "gpt-oss-20b", inputPer1M: 0.075, outputPer1M: 0.3, cacheReadPer1M: 0.0375, batchDiscount: 0.5, sourceUrl: Q, checkedOn: DATE },
-];
+  // Groq, checked 2026-12-21
+  {
+    provider: "groq",
+    model: "gpt-oss-120b",
+    inputPer1M: 0.33,
+    outputPer1M: 0.71,
+    cacheReadPer1M: 0.17,
+    batchDiscount: 0.5,
+    sourceUrl: Q,
+    checkedOn: "2026-12-21"
+  },
+  {
+    provider: "groq",
+    model: "gpt-oss-20b",
+    inputPer1M: 0.17,
+    outputPer1M: 0.36,
+    cacheReadPer1M: 0.09,
+    batchDiscount: 0.5,
+    sourceUrl: Q,
+    checkedOn: "2026-12-21"
+  },
+]; 
