@@ -2,7 +2,7 @@
 
 A free web app that shows teams how much they overpay for LLM APIs. Describe your workload in plain English or fill in a form, and get a sourced cost breakdown with cheaper models, prompt caching, batch pricing and routing savings, plus a shareable report link. Built for engineers and founders whose API bill keeps growing, and as a lead-generation tool for Meterline (a fictional company).
 
-**Live app:** https://llm-cost-optimizer-lemon.vercel.app/?utm_source=chatgpt.com
+**Live app:** https://llm-cost-optimizer-lemon.vercel.app
 **Demo video:** https://drive.google.com/file/d/1FBgBcH6W591spDg3_T9EKtSBM8JmsgLQ/view?usp=sharing
 
 ## Screenshots
