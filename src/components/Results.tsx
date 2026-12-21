@@ -1,6 +1,7 @@
 import { usd } from "@/lib/format";
 import type { analyseWorkload } from "@/lib/engine/engine";
 import type { WorkloadLine } from "@/lib/engine/types";
+import { PRICES } from "@/lib/engine/prices";
 
 type Analysis = ReturnType<typeof analyseWorkload>;
 type LineResult = Analysis["results"][number];
@@ -33,6 +34,8 @@ function Stat({ label, value }: { label: string; value: string }) {
     </div>
   );
 }
+
+const PRICES_CHECKED = PRICES.map((p) => p.checkedOn).sort().pop() ?? "unknown date";
 
 export default function Results({ analysis, lines }: { analysis: Analysis; lines: WorkloadLine[] }) {
   const max = Math.max(...LEVERS.map((l) => analysis.leverTotals[l.key]), 0.01);
@@ -92,8 +95,8 @@ export default function Results({ analysis, lines }: { analysis: Analysis; lines
           summarisation, 50% for RAG, 30% for code and 20% for agentic work. These are estimates
           based on how simple each task type usually is, so test on your own traffic.
         </p>
-                <p className="mt-1 text-xs text-gray-700">
-          Prices come from each provider&apos;s official pricing page, checked in December 2026.
+                 <p className="mt-1 text-xs text-gray-700">
+          Prices come from each provider&apos;s official pricing page, last checked {PRICES_CHECKED}.
           Quality tiers include judgement calls, so test a cheaper model on your own prompts
           before switching.
         </p>
