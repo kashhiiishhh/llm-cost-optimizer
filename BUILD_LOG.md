@@ -13,7 +13,7 @@
 **Hours worked:** 2
 **Shipped today:** Cost engine with ordered levers (downgrade, routing, caching, batch, committed discount), 8 new engine tests, price table, PRICING_SOURCES.md, MODEL_TIERS.md.
 **Learned:** Computing each lever as "cost before minus cost after" in a fixed order makes double-counting impossible by construction.
-**Stuck on:** Finding a sourced quality tier list. There is no single one, so I built tiers from provider docs and public leaderboards and marked every judgement call.
+**Stuck on:** Finding a sourced quality tier list. There is no single one, so I built tiers from each provider's own model lineup and my judgement, and marked every judgement call.
 **Tomorrow:** Workload form with persisted state, results page, chart, intake API with Zod validation and fallback.
 
 ## Day 3 — 2026-12-19
@@ -32,7 +32,7 @@
 
 ## Day 5 — 2026-12-21
 **Hours worked:** 4
-**Shipped today:** Deployed to Vercel and tested the live site; Lighthouse mobile scores of 99 performance, 100 accessibility, 100 best practices, 100 SEO; moved AI intake from a paid model to Groq's free plan; wrote ARCHITECTURE, PROMPTS, GTM, UNIT_ECONOMICS, METRICS, LANDING_COPY, TESTS, RETRO and README; messaged contacts for customer chats and started one conversation over text.
+**Shipped today:** Deployed to Vercel and tested the live site; Lighthouse mobile scores of 99 performance, 100 accessibility, 100 best practices, 100 SEO; moved AI intake from a paid model to Groq's free plan; wrote ARCHITECTURE, PROMPTS, GTM, UNIT_ECONOMICS, METRICS, LANDING_COPY, TESTS, MODEL_TIERS and RETRO; messaged contacts for customer chats and started one conversation over text.
 **Learned:** The AI invented request volumes for a dollar-only sentence and the page showed $50 when I had typed "3K a month", so the review step before calculating is essential. My lead form saved the lead but the confirmation email failed in testing; I am still checking the cause.
-**Stuck on:** "the email not sending to anyone but my own address" with "the confirmation email not sending in testing".
-**Tomorrow:** Submission day. Finish the remaining files and submit the form tonight.
+**Stuck on:** Waiting for customer chat replies, and the confirmation email failing in testing.
+**Tomorrow:** Next steps: compute request counts in code from a stated dollar spend, verify the remaining provider prices, and finish the customer conversations.

@@ -92,6 +92,11 @@ export default function Results({ analysis, lines }: { analysis: Analysis; lines
           summarisation, 50% for RAG, 30% for code and 20% for agentic work. These are estimates
           based on how simple each task type usually is, so test on your own traffic.
         </p>
+                <p className="mt-1 text-xs text-gray-700">
+          Prices come from each provider&apos;s official pricing page, checked in December 2026.
+          Quality tiers include judgement calls, so test a cheaper model on your own prompts
+          before switching.
+        </p>
       </div>
 
       <div className="space-y-6">
