@@ -236,7 +236,7 @@ export default function ShareAndSave({ lines, monthlySavings, annualSavings }: P
           </div>
         )}
 
-        <div aria-hidden="true" className="absolute -left-[9999px]">
+        <div aria-hidden="true" style={{ position: "absolute", left: "-9999px" }}>
           <input
             type="text"
             name="website"
